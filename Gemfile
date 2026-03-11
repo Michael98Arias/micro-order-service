@@ -50,7 +50,7 @@ group :development, :test do
   gem "httparty"
   gem "bunny"
 
-  gem "rspec-rails", "~> 6.1"
+  gem "rspec-rails", "~> 8.0"
   gem "webmock"
   gem "factory_bot_rails"
   gem "rack-cors"
